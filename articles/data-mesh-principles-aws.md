@@ -1,5 +1,5 @@
 ---
-title: "データメッシュ（Data Mesh）とは？4つの原則とAWSでの構成例を図で整理する"
+title: "データメッシュとは？4つの原則とAWSでの構成例を図で整理する"
 emoji: "🧩"
 type: "tech"
 topics: ["データメッシュ", "データ基盤", "AWS", "DataZone", "lakeformation"]
